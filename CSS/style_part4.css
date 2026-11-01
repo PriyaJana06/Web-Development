@@ -21,6 +21,7 @@
     margin-top: 300px;
 } */
 
+
 /* CSS Transform */
 section {
     margin-top: 50px;
@@ -45,22 +46,26 @@ div:nth-of-type(3n) {
     transform: rotate(45deg);
 }
 
+/* scale  */
 #two {
     transform: scale(0.5);
 }
 
+/* translate */
 #three {
     transform: translate(100px, 100px);
     transform: translateX(100px);
     transform: translateX(-100px);
 }
 
+/* skew */
 #four {
     transform: skew(30deg);
     transform: skewX(30deg);
     transform: skewY(-30deg);
 }
 
+/* all transitions */
 #five {
     transform: rotate(30deg) translate(100px);
 }
