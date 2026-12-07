@@ -23,7 +23,7 @@
 
 
 /* CSS Transform */
-section {
+/* section {
     margin-top: 50px;
 }
 div {
@@ -39,33 +39,78 @@ div:nth-of-type(2n) {
 }
 div:nth-of-type(3n) {
     background-color: #ebb02d;
-}
+} */
 
 /* rotate() */
-#one {
+/* #one {
     transform: rotate(45deg);
-}
+} */
 
 /* scale  */
-#two {
+/* #two {
     transform: scale(0.5);
-}
+} */
 
 /* translate */
-#three {
+/* #three {
     transform: translate(100px, 100px);
     transform: translateX(100px);
     transform: translateX(-100px);
-}
+} */
 
 /* skew */
-#four {
+/* #four {
     transform: skew(30deg);
     transform: skewX(30deg);
     transform: skewY(-30deg);
-}
+} */
 
 /* all transitions */
-#five {
+/* #five {
     transform: rotate(30deg) translate(100px);
+} */
+
+div {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    text-align: center;
+    border: 2px solid black;
+    margin: 20px;
+    display: inline-block;
+}
+
+#static {
+    background-color: yellow;
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+#relative {
+    background-color: yellow;
+    position: relative;
+    top: 100px;
+    left: 100px; /*offset*/
+}
+
+#absolute {
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 100px; /*offset*/
+}
+
+#fixed {
+    background-color: yellow;
+    position: fixed;
+    top: 100px;
+    left: 100px; /*offset*/
+}
+
+#sticky{
+    background-color: yellow;
+    position: sticky;
+    top: 100px;
+    left: 100px; /*offset*/
 }
