@@ -1,0 +1,44 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: palevioletred;
+
+    /*Animation Properties*/
+    animation-name: colorAnimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+/*Animation Template*/
+@keyframes fontAnimation {
+    from {
+        font-size: 20px;
+    } to {
+        font-size: 30px;
+    }
+}
+
+@keyframes colorAnimate {
+    0% {
+        background-color:cornflowerblue;
+    } 50% {
+        background-color:blue;
+    } 100% {
+        background-color: rgb(16, 179, 185);
+    }
+}
+
+@keyframes allAnimate {
+    from {
+        font-size: 20px;
+        width:100px;
+        background-color:cornflowerblue;
+    } to{
+        font-size: 30px;
+        width: 300px;
+        background-color:blue;
+    }
+}
