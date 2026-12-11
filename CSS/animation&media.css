@@ -1,18 +1,21 @@
-.box{
+
+/* .box{
     height: 100px;
     width: 300px;
     background-color: palevioletred;
 
-    /*Animation Properties*/
+    /*Animation Properties
     animation-name: colorAnimate;
     animation-duration: 2s;
     animation-timing-function: ease-in;
     animation-delay: 0s;
     animation-iteration-count: infinite;
     animation-direction: normal;
-}
+}*/
+
 
 /*Animation Template*/
+/*
 @keyframes fontAnimation {
     from {
         font-size: 20px;
@@ -40,5 +43,51 @@
         font-size: 30px;
         width: 300px;
         background-color:blue;
+    }
+}
+*/
+
+/*Media Queries*/
+
+h1{
+    background-color: rgb(230, 230, 154);
+    border: 2px solid black;
+}
+
+@media(width: 400px){
+    h1{
+        background-color: rgb(241, 89, 89);
+        color: antiquewhite;
+    }
+
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: rgb(83, 83, 241);
+    }
+}
+
+@media(min-width: 700px){
+    h1{
+        background: greenyellow;
+    }
+}
+
+@media(max-width: 200px){
+    h1{
+        background-color: royalblue;
+    }
+}
+
+@media(min-width: 200px) and (max-width: 300px){
+    h1{
+        background-color: mediumslateblue;
+    }
+}
+
+@media(orientation: landscape){
+    h1{
+        background-color: aqua;
+        color: brown;
     }
 }
