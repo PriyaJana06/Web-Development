@@ -41,3 +41,25 @@
     grid-row: 1/2;
     grid-row: 1/span 2;
 }
+
+
+/*z-index*/
+.box {
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: pink;
+}
+
+.first {
+    background-color: aquamarine;
+    position: relative;
+    z-index: 1;
+}
+
+.second {
+    background-color: darksalmon;
+    position: relative;
+    bottom: 50px;
+    z-index: 2;
+}
